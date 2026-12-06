@@ -1,4 +1,5 @@
 # Tracify
+<<<<<<< HEAD
 
 Plan. Focus. Achieve. A fully offline productivity app for students: tasks with
 deadline reminders, a Pomodoro timer, class reminders, a study hub with
@@ -11,3 +12,6 @@ Created by ZeddR1x.
 - Backup / restore through a JSON file (Settings → Backup & restore)
 
 Run it with `flutter pub get` then `flutter run`.
+=======
+I was bored, so I decided to make this.
+>>>>>>> 9c015d222ac368bbc1abc32916598fc945e0fdbc
