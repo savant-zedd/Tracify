@@ -4,17 +4,13 @@ class UpdateConfig {
   static const String owner = 'savant-zedd';
   static const String repo = 'Tracify';
 
-  static bool get isConfigured =>
-      owner.isNotEmpty &&
-      !owner.startsWith('YOUR_') &&
-      repo.isNotEmpty;
+  static const bool isConfigured = owner != '' && repo != '';
 
-  static String get latestReleaseApi =>
+  static const String latestReleaseApi =
       'https://api.github.com/repos/$owner/$repo/releases/latest';
 
-  static String get releasesPage =>
+  static const String releasesPage =
       'https://github.com/$owner/$repo/releases';
 
-  static const Duration checkInterval =
-      Duration(hours: 6);
+  static const Duration checkInterval = Duration(hours: 6);
 }
